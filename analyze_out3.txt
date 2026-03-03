@@ -1,0 +1,22 @@
+﻿Analyzing 2 items...                                            
+
+   info - Unnecessary use of multiple underscores - lib\screens\homepage.dart:578:20 - unnecessary_underscores
+
+flutter : 1 issue found. 
+(ran in 1.5s)
+At line:1 char:1
++ flutter analyze 
+lib/Screens/homePage.dart 
+lib/main.dart 2>&1 | 
+ForEac ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (1 i  
+  ssue found. (ran in 1.   
+ 5s):String) [], Remote    
+Exception
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 

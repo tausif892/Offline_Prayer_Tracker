@@ -1,0 +1,44 @@
+﻿Analyzing lib...                                                
+
+   info - The variable name 'TimeZoneOffset' isn't a lowerCamelCase identifier - lib\Calculation\calc.dart:9:11 - non_constant_identifier_names
+   info - The variable name 'JD' isn't a lowerCamelCase identifier - lib\Calculation\calc.dart:57:9 - non_constant_identifier_names
+   info - The variable name 'RA' isn't a lowerCamelCase identifier - lib\Calculation\calc.dart:85:9 - non_constant_identifier_names
+   info - The variable name 'T_alpha' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:32:12 - non_constant_identifier_names
+   info - The variable name 'UTCFajr' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:75:11 - non_constant_identifier_names
+   info - The variable name 'UTCSunrise' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:76:11 - non_constant_identifier_names
+   info - The variable name 'UTCDhuhr' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:77:11 - non_constant_identifier_names
+   info - The variable name 'UTCAsr' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:78:11 - non_constant_identifier_names
+   info - The variable name 'UTCMaghrib' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:79:11 - non_constant_identifier_names
+   info - The variable name 'UTCSunset' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:80:11 - non_constant_identifier_names
+   info - The variable name 'UTCIsha' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:81:11 - non_constant_identifier_names
+   info - The variable name 'UTCFajr' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:116:11 - non_constant_identifier_names
+   info - The variable name 'UTCSunrise' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:117:11 - non_constant_identifier_names
+   info - The variable name 'UTCDhuhr' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:118:11 - non_constant_identifier_names
+   info - The variable name 'UTCAsr' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:119:11 - non_constant_identifier_names
+   info - The variable name 'UTCMaghrib' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:120:11 - non_constant_identifier_names
+   info - The variable name 'UTCSunset' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:121:11 - non_constant_identifier_names
+   info - The variable name 'UTCIsha' isn't a lowerCamelCase identifier - lib\Calculation\schedular.dart:122:11 - non_constant_identifier_names
+   info - The file name 'homePage.dart' isn't a lower_case_with_underscores identifier - lib\Screens\homePage.dart:1:1 - file_names
+warning - Unused import: 'dart:io' - lib\Screens\windows_prayer_widget.dart:2:8 - unused_import
+   info - The file name 'listVIew.dart' isn't a lower_case_with_underscores identifier - lib\Widgets\listVIew.dart:1:1 - file_names
+
+flutter : 21 issues 
+found. (ran in 3.3s)
+At line:1 char:1
++ flutter analyze lib/ 
+2>&1 | Out-String | 
+Set-Content -Encoding 
+UTF8 a ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo     
+         : 
+NotSpecified: (21     
+issues found. (ran in  
+   3.3s):String) [], 
+Remo    teException
+    + 
+FullyQualifiedErrorI   
+ d : NativeCommandError
+ 
+
